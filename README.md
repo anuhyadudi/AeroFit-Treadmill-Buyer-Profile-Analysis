@@ -1,23 +1,70 @@
-The market research team at AeroFit wants to identify the characteristics of the target audience for each type of treadmill offered by the company, to provide a better recommendation of the treadmills to new customers. The team decides to investigate whether there are differences across the product with respect to customer characteristics.
+# AeroFit Treadmill Customer Profile Analysis
 
-Perform descriptive analytics to create a customer profile for each AeroFit treadmill product by developing appropriate tables and charts. For each AeroFit treadmill product, construct two-way contingency tables and compute all conditional and marginal probabilities along with their insights/impact on the business.
+## Overview
 
-Product Portfolio:
+This project analyzes customer characteristics for AeroFit treadmill products to help the market research team understand buyer profiles. By investigating differences in customer demographics across treadmill models, AeroFit can enhance product recommendations and tailor marketing strategies to boost sales.
 
-The KP281 is an entry-level treadmill that sells for $1,500;
-The KP481 is for mid-level runners and sells for $1,750;
-The KP781 treadmill is having advanced features and it sells for $2,500.
-Data Description
-The company collected data on individuals who purchased a treadmill from the AeroFit stores during the prior three months. The dataset in aerofit_treadmill_data.csv has the following features:
+## Objectives
 
-Product - product purchased: KP281, KP481, or KP781
-Age - in years
-Gender - male/female
-Education - in years
-MaritalStatus - single or partnered
-Usage - the average number of times the customer plans to use the treadmill each week
-Fitness - self-rated fitness on a 1-5 scale, where 1 is the poor shape and 5 is the excellent shape
-Income - annual income in US dollars
-Miles - the average number of miles the customer expects to walk/run each week
-Practicalities
-Analyze the provided data and provide insights to the best of your abilities. Include the relevant tables/graphs/visualization to explain what you have learned about the market. Make sure that the solution reflects your entire thought process including the preparation of data - it is more important how the code is structured rather than just the final result or plot.
+- Create descriptive analytics profiles for customers of different AeroFit treadmill models.
+- Develop two-way contingency tables showing the relationship between treadmill products and customer characteristics.
+- Calculate marginal and conditional probabilities for these characteristics.
+- Provide actionable insights and business recommendations based on the data analysis.
+
+## Dataset Description
+
+The data used includes:
+
+- **Treadmill Models:** KP281, KP481, KP781, and others.
+- **Customer Characteristics:**  
+  - Income Bracket (e.g., < $35,000, $35,000-$45,000, $45,000-$60,000, $60,000-$85,000, > $85,000)  
+  - Age Group (e.g., 20-40 years, others)  
+  - Fitness Level (1 to 5 scale)  
+  - Usage (miles per week)  
+  - Education (years)
+
+## Analysis Approach
+
+1. **Two-Way Contingency Tables:**  
+   For each pair of treadmill model and customer characteristic, frequency tables were constructed to summarize customer counts by category.
+
+2. **Probability Computations:**  
+   - **Marginal probabilities** determine the overall likelihood of customers belonging to specific treadmill models or characteristic categories.  
+   - **Conditional probabilities** assess the likelihood of a characteristic given a treadmill model or vice versa, showing strong associations.
+
+3. **Visualizations:**  
+   Bar charts and heatmaps highlight distribution patterns and correlations across customer characteristics and treadmill products.
+
+## Key Findings
+
+- **Model KP281** is the best-selling product accounting for **44.0% of all treadmill sales**.
+- Most treadmill customers have incomes between **$45,000 and $80,000**, with **83%** earning between **$35,000 and $85,000**.
+- Only **8%** of customers with incomes below **$35,000** purchase treadmills, indicating a market opportunity.
+- The majority (**88%**) of treadmill buyers are aged **20 to 40 years**.
+- Fitness level strongly correlates with treadmill usage (miles per week); customers at fitness levels 4 and 5 buy **high-end models (KP781)** and run over **150 miles weekly**.
+- KP781 is exclusively purchased by customers with **more than 20 years of education** and income over **$85,000**.
+
+## Business Insights and Recommendations
+
+- KP281 and KP481 should be positioned as **affordable models** aimed at customers with incomes between **$45,000 and $60,000**.
+- KP781 is a **premium model** and should be marketed toward **high-income, highly educated fitness enthusiasts** who use treadmills extensively.
+- AeroFit should **explore marketing strategies to attract customers earning less than $35,000** to expand its market reach.
+- Marketing should focus on key demographics: young adults aged 20-40 with mid-range incomes for affordable models, and older, affluent, highly educated, sporty customers for premium models.
+
+## How to Reproduce
+
+1. Load customer and treadmill sales data.
+2. Construct contingency tables between treadmill models and customer characteristics.
+3. Calculate marginal and conditional probabilities from the frequency data.
+4. Visualize distributions and correlations using bar charts and heatmaps.
+5. Analyze and interpret results to derive actionable business recommendations.
+
+## Tools and Libraries Used
+
+- Python (Pandas, NumPy)
+- Data visualization with Matplotlib and Seaborn
+
+---
+
+This project helps AeroFit tailor its product recommendations and marketing campaigns effectively by understanding its diverse treadmill customer base.
+
